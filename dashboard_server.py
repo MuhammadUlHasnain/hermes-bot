@@ -263,10 +263,10 @@ def read_executed():
         if not text.strip():
             return []
         plain_rows = _parse_csv_rows(text)
-    except Exception:
+    except Exception as e:
+        import logging
+        logging.getLogger(__name__).warning("read_executed failed: %s", e)
         return []
-    except Exception:
-        plain_rows = []
     for row in plain_rows:
         amount = (
             row.get("amount")
@@ -538,9 +538,11 @@ def _build_aiohttp_app():
     async def handle_executed(request):
         try:
             payload = read_executed()
+            return web.json_response({"executed": payload, "error": None})
         except Exception as e:
-            payload = []
-        return web.json_response({"executed": payload, "error": None})
+            import logging
+            logging.getLogger(__name__).exception("handle_executed failed")
+            return web.json_response({"executed": None, "error": str(e)}, status=500)
 
     async def handle_log(request):
         return web.json_response({"log": read_log()})
@@ -548,9 +550,11 @@ def _build_aiohttp_app():
     async def handle_decisions(request):
         try:
             payload = read_decisions()
+            return web.json_response({"decisions": payload, "error": None})
         except Exception as e:
-            payload = []
-        return web.json_response({"decisions": payload, "error": None})
+            import logging
+            logging.getLogger(__name__).exception("handle_decisions failed")
+            return web.json_response({"decisions": None, "error": str(e)}, status=500)
 
     async def handle_open_positions(request):
         try:

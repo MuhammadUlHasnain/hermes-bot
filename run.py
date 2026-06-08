@@ -103,6 +103,14 @@ def daily_reset(state: dict) -> dict:
 async def decision_loop() -> None:
     print("[BOOT] loading config", flush=True)
     cfg = load_config()
+
+    import logging
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s %(levelname)s %(name)s %(message)s",
+        handlers=[logging.StreamHandler()]
+    )
+
     state = load_state()
     state = daily_reset(state)
     state.setdefault("last_trade_time", {})
@@ -288,32 +296,33 @@ async def decision_loop() -> None:
                     if size <= 0:
                         journal.log(f"[SKIP] {symbol} size=0 after size_position")
                         continue
-                    size = size / price_for_sizing if price_for_sizing else size
+                    # size_position() already returns coin amount, do NOT divide again
                     journal.log(f"[SIZING_PRE] symbol={symbol} raw_notional={size * price_for_sizing:.8f} price={price_for_sizing:.8f} size_raw={size:.8f}")
                     try:
                         size_after = float(executor.exchange.amount_to_precision(nsym, size))
                     except Exception as e:
                         journal.log(f"[ERROR] amount_to_precision failed symbol={symbol} size={size:.8f} error={e}")
-                        size_after = size
-                        raise
+                        continue  # Skip this symbol, don't kill the loop
                     journal.log(f"[SIZING_POST] symbol={symbol} after_precision={size_after:.8f} min={min_size} max={max_size}")
-                    if min_size and size_after < float(min_size):
-                        journal.log(f"[SIZING] symbol={symbol} below min, flooring to min and re-rounding")
-                        size = float(min_size)
-                        size = float(executor.exchange.amount_to_precision(nsym, size))
-                        journal.log(f"[SIZING_RE] symbol={symbol} after_floor={size:.8f} min={min_size}")
-                        if size < float(min_size):
-                            journal.log(
-                                f"[SKIP] {symbol} size={size:.8f} still below exchange min={min_size} after re-rounding, skipping"
-                            )
-                            continue
-                        if max_size and size > float(max_size):
-                            size = float(max_size)
-                            journal.log(
-                                f"[RISK] {symbol} size capped to exchange max={max_size}"
-                            )
-                    except Exception:
-                        pass
+                    try:
+                        if min_size and size_after < float(min_size):
+                            journal.log(f"[SIZING] symbol={symbol} below min, flooring to min and re-rounding")
+                            size = float(min_size)
+                            size = float(executor.exchange.amount_to_precision(nsym, size))
+                            journal.log(f"[SIZING_RE] symbol={symbol} after_floor={size:.8f} min={min_size}")
+                            if size < float(min_size):
+                                journal.log(
+                                    f"[SKIP] {symbol} size={size:.8f} still below exchange min={min_size} after re-rounding, skipping"
+                                )
+                                continue
+                            if max_size and size > float(max_size):
+                                size = float(max_size)
+                                journal.log(
+                                    f"[RISK] {symbol} size capped to exchange max={max_size}"
+                                )
+                    except Exception as e:
+                        journal.log(f"[ERROR] post-sizing exception symbol={symbol} error={e}")
+                        continue
 
                     ind = signal.get("indicators", {}) if isinstance(signal.get("indicators"), dict) else {}
                     price_for_review = ind.get("price") if isinstance(ind.get("price"), (int, float)) else None
@@ -534,7 +543,7 @@ async def decision_loop() -> None:
                         sym_r = info.get("symbol") or lpos.get("symbol")
                         if not sym_r:
                             continue
-                        sym = sym_r.replace("USDT", "/USDT") if sym_r.endswith("USDT") else sym_r
+                        sym = executor._normalize_symbol(sym_r, "futures")
                         size = float(info.get("size") or lpos.get("contracts") or 0)
                         if size <= 0:
                             continue

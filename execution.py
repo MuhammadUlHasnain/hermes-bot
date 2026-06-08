@@ -11,6 +11,13 @@ from typing import Any, Dict, List
 import ccxt.async_support as ccxt
 import yaml
 
+# Ensure logging is visible
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s %(levelname)s %(name)s %(message)s",
+    handlers=[logging.StreamHandler()]
+)
+
 LOG = logging.getLogger(__name__)
 
 
@@ -81,37 +88,15 @@ class ExchangeExecutor:
 
     async def fetch_ohlcv(self, symbol: str, timeframe: str = "15m", limit: int = 100) -> List:
         LOG.info("[OHLCV][ENTER] symbol=%s timeframe=%s limit=%s", symbol, timeframe, limit)
-        candidates = []
-        if '/' not in symbol:
-            candidates.extend([symbol, symbol.replace('USDT:USDT', 'USDT'), symbol.replace('/', '')])
-        else:
-            candidates.extend([symbol, symbol.replace('/USDT:USDT', '/USDT'), symbol.replace('/USDT:USDT', 'USDT'), symbol.replace('/', '')])
-        param_variants = [
-            {},
-            {"category": "linear"},
-            {"type": "swap"},
-            {"market": "linear"},
-        ]
-        seen = set()
-        for market_symbol in candidates:
-            if market_symbol in seen:
-                continue
-            seen.add(market_symbol)
-            for params in param_variants:
-                for attempt in range(2):
-                    try:
-                        data = await self.exchange.fetch_ohlcv(market_symbol, timeframe=timeframe, limit=limit, params=params)
-                        LOG.info("[OHLCV] symbol=%s timeframe=%s params=%s returned_type=%s len=%s first=%s last=%s", market_symbol, timeframe, params, type(data).__name__, len(data) if isinstance(data, list) else -1, data[0] if isinstance(data, list) and data else None, data[-1] if isinstance(data, list) and data else None)
-                        if isinstance(data, list) and data:
-                            return data
-                        if isinstance(data, list):
-                            LOG.info("[OHLCV] empty retrying symbol=%s timeframe=%s params=%s attempt=%s", market_symbol, timeframe, params, attempt + 1)
-                            break
-                    except Exception as e:
-                        LOG.info("[OHLCV] exception symbol=%s timeframe=%s params=%s attempt=%s error=%s", market_symbol, timeframe, params, attempt + 1, e)
-                        if attempt < 1:
-                            await asyncio.sleep(0.4)
-        return []
+        normalized = self._normalize_symbol(symbol, "futures" if ":" in symbol else "spot")
+        params = {"category": "linear"} if ":" in symbol else {"type": "spot"}
+        try:
+            data = await self.exchange.fetch_ohlcv(normalized, timeframe=timeframe, limit=limit, params=params)
+            LOG.info("[OHLCV] symbol=%s timeframe=%s len=%s", normalized, timeframe, len(data) if isinstance(data, list) else -1)
+            return data if isinstance(data, list) else []
+        except Exception as e:
+            LOG.warning("[OHLCV] failed symbol=%s error=%s", normalized, e)
+            return []
 
     async def fetch_orderbook(self, symbol: str, limit: int = 20) -> Dict:
         ob = await self.exchange.fetch_order_book(symbol, limit=limit)
@@ -120,27 +105,7 @@ class ExchangeExecutor:
     _TIMESTAMP_PARAM = "recv_window"
 
     async def _signed_params(self, extra=None):
-        params = {"recvWindow": 60000, "timestamp": int(time.time() * 1000)}
-        if extra:
-            params.update(extra)
-        return params
-
-    async def _ts_params(self, extra=None, timeout: int = 8, prewarm: bool = True):
-        try:
-            if prewarm and hasattr(self.exchange, "load_time_diff"):
-                await self.exchange.load_time_diff()
-            server_time = await asyncio.wait_for(
-                self.exchange.fetch_time(),
-                timeout=timeout,
-            )
-            if server_time and server_time > 1e12:
-                server_time = server_time / 1000
-            local_time = time.time()
-            offset = (server_time or local_time) * 1000 - (local_time * 1000)
-            self.exchange.options["timeDifference"] = offset
-        except Exception:
-            self.exchange.options["adjustTimeDifference"] = True
-        params = {"recvWindow": 50000}
+        params = {"recvWindow": 5000}
         if extra:
             params.update(extra)
         return params
@@ -232,7 +197,7 @@ class ExchangeExecutor:
     async def fetch_positions(self) -> Dict:
         for _ in range(3):
             try:
-                params = {"category": "linear", **await self._ts_params()}
+                params = {"category": "linear"}
                 result = await self.exchange.fetch_positions(params=params)
                 if isinstance(result, list):
                     return result

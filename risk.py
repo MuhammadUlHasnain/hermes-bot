@@ -52,12 +52,6 @@ class RiskManager:
         size = target_notional / price
         min_size = min_notional / price
         size = max(size, min_size)
-        # Enforce exchange minimum amount precision for known symbols to avoid order rejections.
-        # Scope fix to the exact known failure path.
-        if str(symbol) == "BTC/USDT:USDT":
-            min_amount = 0.001
-            if size < min_amount:
-                size = min_amount
         return max(size, 0.0)
 
     def _state_lock(self, exclusive=True):
