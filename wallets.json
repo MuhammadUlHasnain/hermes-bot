@@ -1,0 +1,29 @@
+{
+  "arbitrage_bybit": {
+    "label": "Arbitrage (Bybit)",
+    "address": "0x000000000000000000000000000000000000dEaD",
+    "network": "Bybit",
+    "currency": "USDT",
+    "mode": "Arbitrage",
+    "balance": null,
+    "note": "Use funds here for arbitrage trading capital."
+  },
+  "arbitrage_usdc": {
+    "label": "Arbitrage USDC",
+    "address": "0x000000000000000000000000000000000000dEaD",
+    "network": "Unichain",
+    "currency": "USDC",
+    "mode": "Arbitrage",
+    "balance": null,
+    "note": "Reserve USDC for arbitrage settlement."
+  },
+  "spot_futures": {
+    "label": "Spot Futures",
+    "address": "0x000000000000000000000000000000000000dEaD",
+    "network": "Unichain",
+    "currency": "USDT",
+    "mode": "Spot Futures",
+    "balance": null,
+    "note": "Deposit target for spot futures operations."
+  }
+}

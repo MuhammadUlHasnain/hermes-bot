@@ -1,0 +1,104 @@
+{
+  "as_of": "2026-06-03T15:42:24.016353+00:00",
+  "selected_count": 12,
+  "selected": [
+    {
+      "name": "Tether",
+      "symbol": "usdt",
+      "marketcap": 187842514617,
+      "volume_24h": 164271454447,
+      "price": 0.998595,
+      "source": "coingecko"
+    },
+    {
+      "name": "Amp",
+      "symbol": "amp",
+      "marketcap": 56590564,
+      "volume_24h": 79107445326,
+      "price": 0.00065211,
+      "source": "coingecko"
+    },
+    {
+      "name": "Bitcoin",
+      "symbol": "btc",
+      "marketcap": 1326477381288,
+      "volume_24h": 50860951922,
+      "price": 66195,
+      "source": "coingecko"
+    },
+    {
+      "name": "Ethereum",
+      "symbol": "eth",
+      "marketcap": 222284850226,
+      "volume_24h": 23790438720,
+      "price": 1841.84,
+      "source": "coingecko"
+    },
+    {
+      "name": "USDC",
+      "symbol": "usdc",
+      "marketcap": 75918109514,
+      "volume_24h": 20672733752,
+      "price": 0.999617,
+      "source": "coingecko"
+    },
+    {
+      "name": "Solana",
+      "symbol": "sol",
+      "marketcap": 42423197992,
+      "volume_24h": 3900526116,
+      "price": 73.34,
+      "source": "coingecko"
+    },
+    {
+      "name": "XRP",
+      "symbol": "xrp",
+      "marketcap": 75744690340,
+      "volume_24h": 2789034597,
+      "price": 1.22,
+      "source": "coingecko"
+    },
+    {
+      "name": "USD1",
+      "symbol": "usd1",
+      "marketcap": 4666307240,
+      "volume_24h": 1642350814,
+      "price": 0.998295,
+      "source": "coingecko"
+    },
+    {
+      "name": "BNB",
+      "symbol": "bnb",
+      "marketcap": 85544741896,
+      "volume_24h": 1625222732,
+      "price": 634.68,
+      "source": "coingecko"
+    },
+    {
+      "name": "Hyperliquid",
+      "symbol": "hype",
+      "marketcap": 16214276189,
+      "volume_24h": 1456191622,
+      "price": 72.6,
+      "source": "coingecko"
+    },
+    {
+      "name": "NEAR Protocol",
+      "symbol": "near",
+      "marketcap": 3835249177,
+      "volume_24h": 1398134531,
+      "price": 2.94,
+      "source": "coingecko"
+    },
+    {
+      "name": "Zcash",
+      "symbol": "zec",
+      "marketcap": 10287213699,
+      "volume_24h": 1390828563,
+      "price": 616.44,
+      "source": "coingecko"
+    }
+  ],
+  "raw_count": 254,
+  "merged_count": 252
+}

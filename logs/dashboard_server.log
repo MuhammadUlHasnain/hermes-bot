@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/mnt/data/Hermes/trading-bot/dashboard_server.py", line 232, in <module>
+    web.run_app(make_app(), port=PORT, host=HOST)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/aiohttp/web.py", line 517, in run_app
+    loop.run_until_complete(main_task)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8090): [errno 98] address already in use

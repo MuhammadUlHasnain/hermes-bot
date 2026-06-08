@@ -1,0 +1,6 @@
+[BOOT] loading config
+[BOOT] config loaded mode=live
+[BOOT] initializing executor
+[BOOT] connecting exchange
+[BOOT] connected
+[LOOP] symbols=['BTC/USDT:USDT', 'ETH/USDT:USDT', 'SOL/USDT:USDT', 'XRP/USDT:USDT', 'NEAR/USDT:USDT', 'BNB/USDT:USDT']

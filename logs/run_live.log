@@ -1,0 +1,13 @@
+[BOOT] loading config
+[BOOT] config loaded mode=live
+[BOOT] initializing executor
+[BOOT] connecting exchange
+bybit requires to release all resources with an explicit call to the .close() coroutine. If you are using the exchange instance with async coroutines, add `await exchange.close()` to your code into a place when you're done with the exchange and don't need the exchange instance anymore (at the end of your async coroutine).
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7fb97b601010>
+Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x7fb97b74fa20>, 3619.86017354), (<aiohttp.client_proto.ResponseHandler object at 0x7fb97b603230>, 3619.884374252), (<aiohttp.client_proto.ResponseHandler object at 0x7fb97b6241c0>, 3619.917109686), (<aiohttp.client_proto.ResponseHandler object at 0x7fb97b624330>, 3619.940367637), (<aiohttp.client_proto.ResponseHandler object at 0x7fb97b71b050>, 3619.981812335), (<aiohttp.client_proto.ResponseHandler object at 0x7fb97b8df5f0>, 3620.02988961), (<aiohttp.client_proto.ResponseHandler object at 0x7fb97b71ad50>, 3620.070141015), (<aiohttp.client_proto.ResponseHandler object at 0x7fb97b601fd0>, 3620.460608976)])']
+connector: <aiohttp.connector.TCPConnector object at 0x7fb97b600980>
+[BOOT] connected
+[BOOT] balance fetched {'BTC': 5.603e-05, 'ETH': 8.67e-06, 'BRETT': 0.08614194, 'BONK': 0.02509067, 'USDT': 5451.20172041, 'DOGE': 0.068, 'JASMY': 0.00134756, 'LTC': 5.41e-06, 'WIF': 0.0498, 'USDC': 500.9311879, 'UNI': 0.0008139, 'SOL': 0.33076817, 'BCH': 0.00033953, 'EUR': 864.25006411, 'AAVE': 2.813e-05, 'ARB': 0.00798, 'ATOM': 0.00789736, 'AVAX': 0.000146, 'MANA': 0.00799288, 'SUI': 1.47852, 'PEPE': 0.02809032, 'ONDO': 0.00877046, 'INJ': 0.00870813, 'TON': 0.00417117, 'BRZ': 0.0879705, 'CATI': 0.00495331, 'APE': 11.04894, 'DOGS': 32026.20160741, 'MNT': 0.00742338, 'SWELL': 0.46286838, 'WBTC': 6.9e-05, 'STRK': 0.0002, 'B3TR': 0.0275, 'WLD': 6.93907, 'APEX': 0.00021, 'ZKJ': 0.00301185, 'KAS': 1.10736, 'FLOKI': 0.0196, 'ENA': 0.05262519, 'NOT': 0.0081, 'TIA': 0.00617, 'BRL': 0.3437536, 'STETH': 3.38e-06}
+[LOOP] symbols=['BTC/USDT:USDT', 'ETH/USDT:USDT', 'SOL/USDT:USDT', 'XRP/USDT:USDT', 'NEAR/USDT:USDT', 'BNB/USDT:USDT']

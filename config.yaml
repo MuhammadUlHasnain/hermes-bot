@@ -1,0 +1,77 @@
+# Bybit Demo Trading Bot Configuration
+exchange:
+  id: bybit
+  type: demo
+  apiKey: "w4LjhVDyBRkHVQsSAQ"
+  secret: "YQpsfgqQlShHIpgV7hQjeWnNhJdCYTMdY0cw"
+  password: ""
+
+risk:
+  min_notional_usd: 10
+  max_notional_usd: 1000
+  max_total_exposure_pct: 0.05
+  max_leverage: 2
+  max_daily_loss_pct: 0.02
+  cooldown_minutes: 5
+
+trading:
+  timeframe: "1m"
+  trend_timeframe: "1h"
+  symbols:
+    spot:
+      - "BTC/USDT"
+      - "ETH/USDT"
+      - "SOL/USDT"
+      - "XRP/USDT"
+      - "NEAR/USDT"
+      - "BNB/USDT"
+      - "AAVE/USDT"
+      - "PENDLE/USDT"
+    futures:
+      - "BTC/USDT:USDT"
+      - "ETH/USDT:USDT"
+      - "SOL/USDT:USDT"
+      - "XRP/USDT:USDT"
+      - "NEAR/USDT:USDT"
+      - "BNB/USDT:USDT"
+      - "AAVE/USDT:USDT"
+      - "PENDLE/USDT:USDT"
+    day_trading:
+      - "BTC/USDT"
+      - "ETH/USDT"
+      - "SOL/USDT"
+      - "XRP/USDT"
+      - "NEAR/USDT"
+      - "BNB/USDT"
+      - "AAVE/USDT"
+      - "PENDLE/USDT"
+    swing_trading:
+      - "BTC/USDT"
+      - "ETH/USDT"
+      - "SOL/USDT"
+      - "XRP/USDT"
+      - "NEAR/USDT"
+      - "BNB/USDT"
+      - "AAVE/USDT"
+      - "PENDLE/USDT"
+
+strategy:
+  lookback: 20
+  orderbook_depth: 20
+  funding_threshold: 0.0001
+  min_liability_score: 0.55
+
+universe:
+  min_mcap_usd: 50000000
+  min_volume_24h_usd: 5000000
+  min_confidence: 0.6
+  max_spread_pct: 0.15
+  top_n: 12
+
+journal:
+  trades_file: "journal/trades.csv"
+  equity_file: "journal/equity.csv"
+  analysis_file: "journal/analysis.md"
+  logs_dir: "logs"
+
+mode: "live"

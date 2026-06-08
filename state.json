@@ -1,0 +1,35 @@
+{
+  "balance_usdt": 5443.12632295,
+  "open_positions": {},
+  "last_trade_time": {
+    "BTC/USDT:USDT": 1780907517.9053931,
+    "ETH/USDT:USDT": 1780912218.821089,
+    "NEAR/USDT:USDT": 1780912403.9543304,
+    "SOL/USDT:USDT": 1780875333.564502,
+    "XRP/USDT:USDT": 1780907386.722684,
+    "BNB/USDT:USDT": 1780907522.7609465,
+    "ETH/USDT": 1780912409.4198458,
+    "NEAR/USDT": 1780912237.8833377,
+    "PENDLE/USDT:USDT": 1780912495.198651,
+    "BTC/USDT": 1780910286.1999009,
+    "SOL/USDT": 1780912411.5889328
+  },
+  "last_report_date": "2026-06-08",
+  "daily_pnl": 0,
+  "daily_reset_date": "2026-06-08",
+  "total_trades": 311,
+  "winning_trades": 1,
+  "losing_trades": 0,
+  "session_start_balance": 5044.93558502,
+  "dry_run": false,
+  "reward_score": 10,
+  "skill_level": 100,
+  "selected_symbols": [
+    "BTC/USDT:USDT",
+    "ETH/USDT:USDT",
+    "SOL/USDT:USDT",
+    "XRP/USDT:USDT",
+    "NEAR/USDT:USDT",
+    "BNB/USDT:USDT"
+  ]
+}

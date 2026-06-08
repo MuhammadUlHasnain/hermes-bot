@@ -1,0 +1,174 @@
+2026-06-03T13:58:47.535134+00:00 [2026-06-03T13:58:47.534879+00:00] Session start | Balance: 5119.09 USDT
+2026-06-03T13:58:54.793145+00:00 [2026-06-03T13:58:54.792984+00:00] SELL BNB/USDT:USDT | size=51.1909 | reason=trend_down,negative_momentum
+2026-06-03T13:59:02.770518+00:00 [ERROR] bybit {"retCode":10001,"retMsg":"Qty invalid","result":{},"retExtInfo":{},"time":1780495142616}
+2026-06-03T13:59:53.651663+00:00 [2026-06-03T13:59:53.651490+00:00] Session start | Balance: 5101.28 USDT
+2026-06-03T14:00:04.879744+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780495204727}
+2026-06-03T14:00:07.230266+00:00 [ERROR] bybit {"retCode":10001,"retMsg":"Qty invalid","result":{},"retExtInfo":{},"time":1780495206570}
+2026-06-03T14:01:09.408626+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780495269237}
+2026-06-03T14:01:18.918788+00:00 [ERROR] bybit {"retCode":10001,"retMsg":"Qty invalid","result":{},"retExtInfo":{},"time":1780495278126}
+2026-06-03T14:02:29.783997+00:00 [2026-06-03T14:02:29.783757+00:00] Session start | Balance: 5101.28 USDT
+2026-06-03T14:02:35.350005+00:00 [ERROR] bybit {"retCode":10001,"retMsg":"Qty invalid","result":{},"retExtInfo":{},"time":1780495355149}
+2026-06-03T14:02:37.910906+00:00 [ERROR] bybit {"retCode":10001,"retMsg":"Qty invalid","result":{},"retExtInfo":{},"time":1780495357720}
+2026-06-03T14:03:38.343244+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780495418149}
+2026-06-03T14:04:41.412194+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780495481220}
+2026-06-03T14:05:49.632103+00:00 [2026-06-03T14:05:49.631928+00:00] SELL BNB/USDT:USDT | size=51.1909 | reason=trend_down,negative_momentum
+2026-06-03T14:05:58.474541+00:00 [ERROR] bybit {"retCode":10001,"retMsg":"Qty invalid","result":{},"retExtInfo":{},"time":1780495557693}
+2026-06-03T14:07:19.360115+00:00 [ERROR] bybit {"retCode":10001,"retMsg":"Qty invalid","result":{},"retExtInfo":{},"time":1780495638824}
+2026-06-03T14:08:21.933329+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780495701773}
+2026-06-03T14:09:24.294886+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780495764136}
+2026-06-03T14:10:28.801405+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780495828594}
+2026-06-03T14:11:32.290245+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780495891088}
+2026-06-03T14:12:34.826429+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780495954663}
+2026-06-03T14:13:41.085005+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780496019558}
+2026-06-03T14:14:44.507100+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780496084310}
+2026-06-03T14:16:03.430275+00:00 [ERROR] bybit {"retCode":10001,"retMsg":"Qty invalid","result":{},"retExtInfo":{},"time":1780496162902}
+2026-06-03T14:17:08.699741+00:00 [2026-06-03T14:17:08.699600+00:00] BUY ETC/USDT:USDT | size=51.1909 | reason=trend_up,positive_momentum,bid_pressure
+2026-06-03T14:17:15.673280+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780496235485}
+2026-06-03T14:18:30.881196+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780496310562}
+2026-06-03T14:19:34.100275+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780496373907}
+2026-06-03T14:20:42.038211+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780496441852}
+2026-06-03T14:21:52.368463+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780496512182}
+2026-06-03T14:22:55.736667+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780496575634}
+2026-06-03T14:24:19.069897+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780496658325}
+2026-06-03T14:25:38.694136+00:00 [ERROR] bybit GET https://api-demo.bybit.com/v5/market/kline?symbol=ETCUSDT&limit=100&interval=60&category=linear
+2026-06-03T14:26:52.437332+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780496811892}
+2026-06-03T14:56:25.133073+00:00 [ERROR] bybit GET https://api-demo.bybit.com/v5/market/kline?symbol=SOLUSDT&limit=100&interval=60&category=linear
+2026-06-03T14:57:43.154021+00:00 [ERROR] bybit {"retCode":10001,"retMsg":"Qty invalid","result":{},"retExtInfo":{},"time":1780498663029}
+2026-06-03T14:58:58.618978+00:00 [ERROR] bybit {"retCode":10001,"retMsg":"Qty invalid","result":{},"retExtInfo":{},"time":1780498738494}
+2026-06-03T15:01:19.966553+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780498879915}
+2026-06-03T15:05:09.229429+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780499109083}
+2026-06-03T15:06:23.683674+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780499183501}
+2026-06-03T15:07:30.367985+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780499250299}
+2026-06-03T15:08:38.304377+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780499318232}
+2026-06-03T15:11:03.461201+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780499463295}
+2026-06-03T15:12:11.435110+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780499530821}
+2026-06-03T15:13:19.619575+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780499599529}
+2026-06-03T15:14:29.203056+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780499669131}
+2026-06-03T15:22:14.851113+00:00 [ERROR] bybit {"retCode":110007,"retMsg":"ab not enough for new order","result":{},"retExtInfo":{},"time":1780500134565}
+2026-06-03T15:23:29.649911+00:00 [ERROR] bybit {"retCode":10001,"retMsg":"Qty invalid","result":{},"retExtInfo":{},"time":1780500209588}
+2026-06-03T15:26:36.849987+00:00 [ERROR] bybit {"retCode":10001,"retMsg":"Qty invalid","result":{},"retExtInfo":{},"time":1780500396144}
+2026-06-03T15:30:37.525038+00:00 [ERROR] bybit GET https://api-demo.bybit.com/v5/market/kline?symbol=BTCUSDT&limit=100&interval=15&category=linear
+2026-06-03T15:33:14.355403+00:00 [ERROR] bybit GET https://api-demo.bybit.com/v5/market/kline?symbol=BTCUSDT&limit=100&interval=15&category=linear
+2026-06-03T15:34:51.818718+00:00 [2026-06-03T15:34:51.818624+00:00] Session start | Balance: 5044.94 USDT
+2026-06-03T15:35:52.206710+00:00 [ERROR] bybit {"retCode":10001,"retMsg":"Qty invalid","result":{},"retExtInfo":{},"time":1780500952736}
+2026-06-03T15:37:56.133211+00:00 [2026-06-03T15:37:56.133148+00:00] SELL BNB/USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bull
+2026-06-03T15:39:52.266662+00:00 [ERROR] bybit {"retCode":10001,"retMsg":"Qty invalid","result":{},"retExtInfo":{},"time":1780501192087}
+2026-06-03T15:48:37.210694+00:00 [2026-06-03T15:48:37.210575+00:00] Session start | Balance: 5044.94 USDT
+2026-06-03T15:56:07.060741+00:00 [2026-06-03T15:56:07.060640+00:00] Session start | Balance: 5044.94 USDT
+2026-06-03T16:08:09.874808+00:00 [2026-06-03T16:08:09.874670+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bear,bb_low
+2026-06-03T16:13:55.817193+00:00 [2026-06-03T16:13:55.817060+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bear,bb_low
+2026-06-03T16:19:38.761016+00:00 [2026-06-03T16:19:38.760871+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bear,bb_low
+2026-06-03T16:25:17.032137+00:00 [2026-06-03T16:25:17.031975+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,rsi_oversold,macd_bear,bb_low
+2026-06-03T16:26:09.217158+00:00 [2026-06-03T16:26:09.217087+00:00] Session start | Balance: 5044.72 USDT
+2026-06-03T16:30:47.118846+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:30:51.953411+00:00 [2026-06-03T16:30:51.953251+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,rsi_oversold,macd_bear,bb_low
+2026-06-03T16:31:53.726330+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:33:05.251114+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:34:12.183514+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:35:19.850933+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:36:27.029658+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:36:27.394653+00:00 [2026-06-03T16:36:27.394462+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,rsi_oversold,macd_bear,bb_low
+2026-06-03T16:37:40.826602+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:38:48.045978+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:39:54.630255+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:41:04.951634+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:42:14.560067+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:42:16.615437+00:00 [2026-06-03T16:42:16.615279+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,bid_pressure,macd_bear
+2026-06-03T16:43:20.999310+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:44:28.806516+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:45:36.083780+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:46:36.054047+00:00 [ERROR] bybit GET https://api-demo.bybit.com/v5/market/kline?symbol=BTCUSDT&limit=100&interval=15&category=linear
+2026-06-03T16:46:40.124953+00:00 [ERROR] bybit GET https://api-demo.bybit.com/v5/market/kline?symbol=BTCUSDT&limit=100&interval=15&category=linear
+2026-06-03T16:46:49.800296+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:47:36.358177+00:00 [2026-06-03T16:47:36.358003+00:00] Session start | Balance: 5452.01 USDT
+2026-06-03T16:47:36.359082+00:00 [INIT] position refresh failed: 'ExchangeExecutor' object has no attribute 'fetch_positions'
+2026-06-03T16:47:46.810018+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:47:49.113768+00:00 [2026-06-03T16:47:49.113578+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,macd_bear
+2026-06-03T16:48:05.810392+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:48:59.715344+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:49:15.127247+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:50:06.907826+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:50:22.033815+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:51:13.914247+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:51:32.954757+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:52:20.663276+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:52:40.288979+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:53:27.056047+00:00 [2026-06-03T16:53:27.055889+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,macd_bear
+2026-06-03T16:53:27.341430+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:53:47.380404+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:54:34.231260+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:54:54.249347+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:55:43.382743+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:56:01.346408+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:56:51.505392+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:57:09.594699+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:57:59.013333+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:58:16.877683+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:59:00.737164+00:00 [2026-06-03T16:59:00.737005+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,bid_pressure,macd_bear
+2026-06-03T16:59:06.170812+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T16:59:24.750104+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:00:13.979613+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:00:31.516185+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:01:22.557403+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:01:38.907210+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:02:29.845551+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:02:45.845170+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:03:31.200944+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:03:47.271987+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:04:30.580930+00:00 [2026-06-03T17:04:30.580749+00:00] SELL BTC/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bear
+2026-06-03T17:04:32.552311+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:04:37.011395+00:00 [2026-06-03T17:04:37.011241+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,macd_bear
+2026-06-03T17:04:48.781750+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:05:35.090078+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:05:38.999126+00:00 [2026-06-03T17:05:38.998977+00:00] SELL ETH/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,bid_pressure,macd_bear
+2026-06-03T17:05:50.453308+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:06:37.017967+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:06:52.006014+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:07:38.990995+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:07:53.763608+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:08:41.355880+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:08:46.523699+00:00 [2026-06-03T17:08:46.523518+00:00] Session start | Balance: 5452.01 USDT
+2026-06-03T17:08:55.244549+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:09:42.972913+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:09:57.230860+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:09:59.987462+00:00 [2026-06-03T17:09:59.987289+00:00] SELL BTC/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bear
+2026-06-03T17:10:05.427002+00:00 [2026-06-03T17:10:05.426852+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bear
+2026-06-03T17:10:44.661361+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:10:58.737633+00:00 [ERROR] name 'journal' is not defined
+2026-06-03T17:28:58.002471+00:00 [2026-06-03T17:28:58.002274+00:00] Session start | Balance: 5452.01 USDT
+2026-06-03T17:36:53.458834+00:00 [2026-06-03T17:36:53.458679+00:00] Session start | Balance: 5452.01 USDT
+2026-06-03T18:01:33.660085+00:00 [2026-06-03T18:01:33.659872+00:00] Session start | Balance: 5448.93 USDT
+2026-06-03T18:33:29.439836+00:00 [2026-06-03T18:33:29.439637+00:00] Session start | Balance: 5448.71 USDT
+2026-06-03T18:34:41.479646+00:00 [2026-06-03T18:34:41.479439+00:00] SELL ETH/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bear
+2026-06-03T18:34:43.525382+00:00 [2026-06-03T18:34:43.525231+00:00] SELL SOL/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,macd_bear
+2026-06-03T18:35:52.659610+00:00 [2026-06-03T18:35:52.659432+00:00] SELL BTC/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bear
+2026-06-03T18:40:18.641937+00:00 [2026-06-03T18:40:18.641774+00:00] SELL ETH/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bear
+2026-06-03T18:40:19.912935+00:00 [2026-06-03T18:40:19.912586+00:00] SELL SOL/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,macd_bear
+2026-06-03T18:42:35.854430+00:00 [2026-06-03T18:42:35.854257+00:00] SELL BTC/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bull
+2026-06-03T18:45:56.081910+00:00 [2026-06-03T18:45:56.081754+00:00] SELL SOL/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bull
+2026-06-03T18:50:23.819031+00:00 [2026-06-03T18:50:23.818879+00:00] SELL ETH/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bull
+2026-06-03T18:51:32.707885+00:00 [2026-06-03T18:51:32.707689+00:00] SELL BTC/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bull
+2026-06-03T18:51:33.778676+00:00 [2026-06-03T18:51:33.778512+00:00] SELL SOL/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,macd_bull
+2026-06-03T18:55:57.926279+00:00 [2026-06-03T18:55:57.926121+00:00] SELL ETH/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bull
+2026-06-03T19:02:44.359940+00:00 [2026-06-03T19:02:44.359781+00:00] SELL BTC/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bull
+2026-06-03T19:02:45.417284+00:00 [2026-06-03T19:02:45.417133+00:00] SELL ETH/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bull
+2026-06-03T21:01:03.659652+00:00 [2026-06-03T21:01:03.659487+00:00] SELL BTC/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,rsi_oversold,macd_bear,bb_low
+2026-06-03T21:01:04.899804+00:00 [2026-06-03T21:01:04.899645+00:00] SELL ETH/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,rsi_oversold,macd_bear,bb_low
+2026-06-03T21:01:06.829117+00:00 [2026-06-03T21:01:06.828965+00:00] SELL SOL/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bear,bb_low
+2026-06-03T21:01:07.865429+00:00 [2026-06-03T21:01:07.865188+00:00] SELL XRP/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,rsi_oversold,macd_bear
+2026-06-03T21:02:16.109015+00:00 [2026-06-03T21:02:16.108835+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,ask_pressure,macd_bear
+2026-06-03T23:52:41.390807+00:00 [2026-06-03T23:52:41.390629+00:00] Session start | Balance: 5451.20 USDT
+2026-06-03T23:52:47.461938+00:00 [2026-06-03T23:52:47.461749+00:00] SELL NEAR/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bear
+2026-06-03T23:52:48.490188+00:00 [2026-06-03T23:52:48.490031+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,macd_bear
+2026-06-03T23:53:35.043102+00:00 [2026-06-03T23:53:35.042933+00:00] Session start | Balance: 5451.20 USDT
+2026-06-03T23:53:37.089325+00:00 [2026-06-03T23:53:37.089163+00:00] SELL BTC/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,rsi_oversold,macd_bear,bb_low
+2026-06-03T23:56:14.036507+00:00 [2026-06-03T23:56:14.036356+00:00] SELL XRP/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,macd_bear
+2026-06-03T23:57:19.307716+00:00 [2026-06-03T23:57:19.307555+00:00] SELL BTC/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,rsi_oversold,macd_bear,bb_low
+2026-06-03T23:58:27.137250+00:00 [2026-06-03T23:58:27.137086+00:00] SELL ETH/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,ask_pressure,macd_bull
+2026-06-03T23:58:28.961919+00:00 [2026-06-03T23:58:28.961734+00:00] SELL NEAR/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,bid_pressure,macd_bear
+2026-06-03T23:58:29.560441+00:00 [2026-06-03T23:58:29.560284+00:00] Session start | Balance: 5451.20 USDT
+2026-06-03T23:58:30.207932+00:00 [2026-06-03T23:58:30.207740+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,macd_bear
+2026-06-03T23:58:32.340316+00:00 [2026-06-03T23:58:32.340150+00:00] SELL NEAR/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,macd_bear
+2026-06-03T23:58:33.381686+00:00 [2026-06-03T23:58:33.381526+00:00] SELL BNB/USDT:USDT | size=0.0000 | reason=trend_down,negative_momentum,macd_bear
+2026-06-03T23:59:41.771371+00:00 [BOOT] ok balance=5451.20172041
+2026-06-03T23:59:54.746775+00:00 [2026-06-03T23:59:54.746620+00:00] Session start | Balance: 5451.20 USDT

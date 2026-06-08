@@ -1,0 +1,16 @@
+2026-06-04T20:26:40.658331+00:00 [2026-06-04T20:26:40.658086+00:00] Session start | Balance: 5455.01 USDT
+2026-06-04T20:26:44.666622+00:00 [2026-06-04T20:26:44.666489+00:00] BUY BTC/USDT:USDT | size=0.0009 | reason=tight_spread_fallback:low_confidence:0.18
+2026-06-04T20:26:45.966094+00:00 [2026-06-04T20:26:45.966010+00:00] BUY ETH/USDT:USDT | size=0.0309 | reason=tight_spread_fallback:low_confidence:0.24
+2026-06-04T20:26:48.616221+00:00 [2026-06-04T20:26:48.616144+00:00] BUY NEAR/USDT:USDT | size=23.4821 | reason=tight_spread_fallback:low_confidence:-0.50
+2026-06-04T20:29:14.998305+00:00 [2026-06-04T20:29:14.998166+00:00] Session start | Balance: 5455.01 USDT
+2026-06-04T20:32:11.297699+00:00 [2026-06-04T20:32:11.297521+00:00] BUY BTC/USDT:USDT | size=0.0009 | reason=tight_spread_fallback:low_confidence:-0.09
+2026-06-04T20:32:12.910784+00:00 [2026-06-04T20:32:12.910665+00:00] BUY ETH/USDT:USDT | size=0.0308 | reason=tight_spread_fallback:low_confidence:0.14
+2026-06-04T20:32:16.327674+00:00 [2026-06-04T20:32:16.327591+00:00] BUY NEAR/USDT:USDT | size=23.4146 | reason=tight_spread_fallback:low_confidence:-0.10
+2026-06-04T20:38:05.598756+00:00 [2026-06-04T20:38:05.598642+00:00] BUY BTC/USDT:USDT | size=0.0009 | reason=tight_spread_fallback:low_confidence:-0.08
+2026-06-04T20:38:07.081807+00:00 [2026-06-04T20:38:07.081702+00:00] BUY ETH/USDT:USDT | size=0.0308 | reason=tight_spread_fallback:low_confidence:-0.06
+2026-06-04T20:38:10.422349+00:00 [2026-06-04T20:38:10.422258+00:00] BUY NEAR/USDT:USDT | size=23.4740 | reason=tight_spread_fallback:low_confidence:-0.50
+2026-06-04T20:44:07.923236+00:00 [2026-06-04T20:44:07.923153+00:00] BUY BTC/USDT:USDT | size=0.0009 | reason=tight_spread_fallback:low_confidence:0.26
+2026-06-04T20:44:09.800127+00:00 [2026-06-04T20:44:09.800043+00:00] BUY ETH/USDT:USDT | size=0.0308 | reason=tight_spread_fallback:low_confidence:0.14
+2026-06-04T20:44:13.300190+00:00 [2026-06-04T20:44:13.300113+00:00] BUY NEAR/USDT:USDT | size=23.5196 | reason=tight_spread_fallback:low_confidence:-0.35
+2026-06-04T21:06:33.847190+00:00 [2026-06-04T21:06:33.847031+00:00] Session start | Balance: 5454.92 USDT
+2026-06-04T21:38:09.399960+00:00 [2026-06-04T21:38:09.399750+00:00] SELL NEAR/USDT:USDT | size=24.4478 | reason=trend_down,negative_momentum,ask_pressure,macd_bear_falling
