@@ -577,3 +577,12 @@ timestamp,symbol,side,size,price,status,reason,pnl,notional,mode
 2026-06-08T12:59:20.317987+00:00,BNB/USDT:USDT,sell,0.090289,0.0000,dry_run,reduce_hold:low_confidence:0.24,,,dry_run
 2026-06-08T13:00:45.301940+00:00,NEAR/USDT:USDT,buy,24.806160,0.0000,dry_run,"trend_up,positive_momentum,bid_pressure,macd_bull_rising",,,dry_run
 2026-06-08T13:02:18.081576+00:00,PENDLE/USDT,buy,42.292864,0.0000,dry_run,"trend_up,bid_pressure,rsi_neutral_bull,macd_bull_rising,bb_low_mid",,,dry_run
+2026-06-08T13:04:54.670475+00:00,ETH/USDT:USDT,sell,0.032198,0.0000,dry_run,reduce_hold:low_confidence:0.13,,,dry_run
+2026-06-08T13:04:55.450730+00:00,SOL/USDT:USDT,sell,0.812462,0.0000,dry_run,reduce_hold:low_confidence:0.14,,,dry_run
+2026-06-08T13:04:57.101252+00:00,BNB/USDT:USDT,sell,0.090424,0.0000,dry_run,reduce_hold:low_confidence:-0.01,,,dry_run
+2026-06-08T13:10:30.207043+00:00,ETH/USDT:USDT,sell,0.032193,0.0000,dry_run,reduce_hold:low_confidence:0.28,,,dry_run
+2026-06-08T13:10:31.056448+00:00,SOL/USDT:USDT,sell,0.813677,0.0000,dry_run,reduce_hold:low_confidence:0.14,,,dry_run
+2026-06-08T13:10:33.558241+00:00,BNB/USDT:USDT,sell,0.090439,0.0000,dry_run,reduce_hold:low_confidence:0.24,,,dry_run
+2026-06-08T13:16:14.342043+00:00,ETH/USDT:USDT,sell,0.032171,0.0000,dry_run,reduce_hold:low_confidence:-0.02,,,dry_run
+2026-06-08T13:16:15.223097+00:00,SOL/USDT:USDT,sell,0.813069,0.0000,dry_run,reduce_hold:low_confidence:0.10,,,dry_run
+2026-06-08T13:16:17.881904+00:00,BNB/USDT:USDT,sell,0.090454,0.0000,dry_run,reduce_hold:low_confidence:0.09,,,dry_run

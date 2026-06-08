@@ -6,45 +6,18 @@
       "size": 0.001,
       "entry_price": "63186.3",
       "mode": "dry_run",
-      "opened_at": 1780923751.0570412,
-      "tp": 0.0,
-      "sl": 0.0
-    },
-    "SOL/USDT:USDT": {
-      "side": "buy",
-      "size": 0.8,
-      "entry_price": "64.16",
-      "mode": "dry_run",
-      "opened_at": 1780923751.0570517,
-      "tp": 0.0,
-      "sl": 0.0
-    },
-    "BNB/USDT:USDT": {
-      "side": "buy",
-      "size": 0.09,
-      "entry_price": "588.2",
-      "mode": "dry_run",
-      "opened_at": 1780923751.05706,
-      "tp": 0.0,
-      "sl": 0.0
-    },
-    "ETH/USDT:USDT": {
-      "side": "buy",
-      "size": 0.03,
-      "entry_price": "1618.47",
-      "mode": "dry_run",
-      "opened_at": 1780923751.0570683,
+      "opened_at": 1780924512.3808837,
       "tp": 0.0,
       "sl": 0.0
     }
   },
   "last_trade_time": {
     "BTC/USDT:USDT": 1780922907.7776895,
-    "ETH/USDT:USDT": 1780923557.0500207,
+    "ETH/USDT:USDT": 1780924574.3425283,
     "NEAR/USDT:USDT": 1780923645.302436,
-    "SOL/USDT:USDT": 1780923557.8284206,
+    "SOL/USDT:USDT": 1780924575.2235758,
     "XRP/USDT:USDT": 1780907386.722684,
-    "BNB/USDT:USDT": 1780923560.3187664,
+    "BNB/USDT:USDT": 1780924577.882393,
     "ETH/USDT": 1780922775.0323927,
     "NEAR/USDT": 1780922780.4165187,
     "PENDLE/USDT:USDT": 1780921066.915268,
@@ -54,14 +27,14 @@
     "AAVE/USDT": 1780921301.9071343
   },
   "last_report_date": "2026-06-08",
-  "daily_pnl": 11.588299999999986,
+  "daily_pnl": 28.49194999999999,
   "daily_reset_date": "2026-06-08",
-  "total_trades": 361,
-  "winning_trades": 7,
+  "total_trades": 370,
+  "winning_trades": 16,
   "losing_trades": 0,
   "session_start_balance": 5044.93558502,
   "dry_run": false,
-  "reward_score": 70,
+  "reward_score": 160,
   "skill_level": 100,
   "selected_symbols": [
     "BTC/USDT:USDT",

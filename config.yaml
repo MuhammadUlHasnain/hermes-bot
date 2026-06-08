@@ -74,4 +74,4 @@ journal:
   analysis_file: "journal/analysis.md"
   logs_dir: "logs"
 
-mode: "dry_run"
+mode: "live"
