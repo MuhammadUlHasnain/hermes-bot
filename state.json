@@ -6,7 +6,34 @@
       "size": 0.001,
       "entry_price": "63186.3",
       "mode": "dry_run",
-      "opened_at": 1780924512.3808837,
+      "opened_at": 1780924599.9690173,
+      "tp": 0.0,
+      "sl": 0.0
+    },
+    "SOL/USDT:USDT": {
+      "side": "buy",
+      "size": 0.8,
+      "entry_price": "64.16",
+      "mode": "dry_run",
+      "opened_at": 1780924599.9690244,
+      "tp": 0.0,
+      "sl": 0.0
+    },
+    "BNB/USDT:USDT": {
+      "side": "buy",
+      "size": 0.09,
+      "entry_price": "588.2",
+      "mode": "dry_run",
+      "opened_at": 1780924599.9690304,
+      "tp": 0.0,
+      "sl": 0.0
+    },
+    "ETH/USDT:USDT": {
+      "side": "buy",
+      "size": 0.03,
+      "entry_price": "1618.47",
+      "mode": "dry_run",
+      "opened_at": 1780924599.9690351,
       "tp": 0.0,
       "sl": 0.0
     }

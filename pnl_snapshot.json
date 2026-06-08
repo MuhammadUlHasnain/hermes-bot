@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-06-08T13:15:12.382791+00:00",
+  "timestamp": "2026-06-08T13:16:39.970541+00:00",
   "balance_usdt": 5443.09157048,
-  "daily_pnl": 22.840499999999995,
+  "daily_pnl": 28.49194999999999,
   "open_positions": 4,
-  "reward_score": 130,
+  "reward_score": 160,
   "skill_level": 100,
-  "winning_trades": 13,
+  "winning_trades": 16,
   "losing_trades": 0
 }
