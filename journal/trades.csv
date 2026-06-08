@@ -576,3 +576,4 @@ timestamp,symbol,side,size,price,status,reason,pnl,notional,mode
 2026-06-08T12:59:17.827641+00:00,SOL/USDT:USDT,sell,0.809562,0.0000,dry_run,reduce_hold:low_confidence:0.22,,,dry_run
 2026-06-08T12:59:20.317987+00:00,BNB/USDT:USDT,sell,0.090289,0.0000,dry_run,reduce_hold:low_confidence:0.24,,,dry_run
 2026-06-08T13:00:45.301940+00:00,NEAR/USDT:USDT,buy,24.806160,0.0000,dry_run,"trend_up,positive_momentum,bid_pressure,macd_bull_rising",,,dry_run
+2026-06-08T13:02:18.081576+00:00,PENDLE/USDT,buy,42.292864,0.0000,dry_run,"trend_up,bid_pressure,rsi_neutral_bull,macd_bull_rising,bb_low_mid",,,dry_run

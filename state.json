@@ -6,7 +6,7 @@
       "size": 0.001,
       "entry_price": "63186.3",
       "mode": "dry_run",
-      "opened_at": 1780923668.130842,
+      "opened_at": 1780923751.0570412,
       "tp": 0.0,
       "sl": 0.0
     },
@@ -15,7 +15,7 @@
       "size": 0.8,
       "entry_price": "64.16",
       "mode": "dry_run",
-      "opened_at": 1780923668.1308491,
+      "opened_at": 1780923751.0570517,
       "tp": 0.0,
       "sl": 0.0
     },
@@ -24,7 +24,7 @@
       "size": 0.09,
       "entry_price": "588.2",
       "mode": "dry_run",
-      "opened_at": 1780923668.1308548,
+      "opened_at": 1780923751.05706,
       "tp": 0.0,
       "sl": 0.0
     },
@@ -33,7 +33,7 @@
       "size": 0.03,
       "entry_price": "1618.47",
       "mode": "dry_run",
-      "opened_at": 1780923668.1308599,
+      "opened_at": 1780923751.0570683,
       "tp": 0.0,
       "sl": 0.0
     }
@@ -50,13 +50,13 @@
     "PENDLE/USDT:USDT": 1780921066.915268,
     "BTC/USDT": 1780922772.8406126,
     "SOL/USDT": 1780922777.2207046,
-    "PENDLE/USDT": 1780922529.5404353,
+    "PENDLE/USDT": 1780923738.08224,
     "AAVE/USDT": 1780921301.9071343
   },
   "last_report_date": "2026-06-08",
   "daily_pnl": 11.588299999999986,
   "daily_reset_date": "2026-06-08",
-  "total_trades": 360,
+  "total_trades": 361,
   "winning_trades": 7,
   "losing_trades": 0,
   "session_start_balance": 5044.93558502,
